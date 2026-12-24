@@ -21,7 +21,7 @@ values to persist. Nothing here owns a table.
 go get github.com/anchoo2kewl/go-login
 ```
 
-Requires Go 1.25, which is go-webauthn's floor.
+Requires Go 1.26, which is go-webauthn's floor.
 
 ## Two-factor codes
 
